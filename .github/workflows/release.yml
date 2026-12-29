@@ -11,6 +11,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: zip -qr "WarpUI-${GITHUB_REF_NAME#v}.zip" Interface CREDITS.md
-      - run: gh release create "$GITHUB_REF_NAME" "WarpUI-${GITHUB_REF_NAME#v}.zip" --title "WarpUI ${GITHUB_REF_NAME#v}" --generate-notes
+      - name: Release notes
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          {
+            echo "## Install"
+            echo "1. Close the game completely."
+            echo "2. Download **WarpUI-$v.zip** below and unzip it."
+            echo "3. Copy the \`Interface\` folder into your Return of Reckoning folder."
+            echo "4. Start the game and type \`/warp\`."
+            echo
+            echo "## What is new"
+            awk -v h="## $v" '$0==h{on=1;next} /^## /{on=0} on' CHANGELOG.md
+            echo "Thanks to the addon authors in [CREDITS.md](https://github.com/$GITHUB_REPOSITORY/blob/main/CREDITS.md)."
+          } > /tmp/notes.md
+      - run: gh release create "$GITHUB_REF_NAME" "WarpUI-${GITHUB_REF_NAME#v}.zip" --title "WarpUI ${GITHUB_REF_NAME#v}" --notes-file /tmp/notes.md
         env:
           GH_TOKEN: ${{ github.token }}
