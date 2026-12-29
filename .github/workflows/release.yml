@@ -1,4 +1,5 @@
-# Push a tag like v0.24.0 and GitHub makes the release with the install ZIP.
+# Push a tag like v0.24.0, or publish a release with that tag on GitHub.
+# The install ZIP and the notes are added by themselves.
 name: Release
 on:
   push:
@@ -25,6 +26,14 @@ jobs:
             awk -v h="## $v" '$0==h{on=1;next} /^## /{on=0} on' CHANGELOG.md
             echo "Thanks to the addon authors in [CREDITS.md](https://github.com/$GITHUB_REPOSITORY/blob/main/CREDITS.md)."
           } > /tmp/notes.md
-      - run: gh release create "$GITHUB_REF_NAME" "WarpUI-${GITHUB_REF_NAME#v}.zip" --title "WarpUI ${GITHUB_REF_NAME#v}" --notes-file /tmp/notes.md
+      - name: Publish, or fill in a release made by hand on GitHub
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "WarpUI-$v.zip" --clobber
+            gh release edit "$GITHUB_REF_NAME" --title "WarpUI $v" --notes-file /tmp/notes.md
+          else
+            gh release create "$GITHUB_REF_NAME" "WarpUI-$v.zip" --title "WarpUI $v" --notes-file /tmp/notes.md
+          fi
         env:
           GH_TOKEN: ${{ github.token }}
