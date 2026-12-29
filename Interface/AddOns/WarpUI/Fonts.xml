@@ -1,0 +1,48 @@
+<Interface><Assets>
+<Font name="G52Hud14" face="Warp Sans Bold" file="warpfont.ttf" height="14" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G9Num12" face="Warp Sans Bold" file="warpfont.ttf" height="12" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G9Num13" face="Warp Sans Bold" file="warpfont.ttf" height="13" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G9Num14" face="Warp Sans Bold" file="warpfont.ttf" height="14" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G9Num16" face="Warp Sans Bold" file="warpfont.ttf" height="16" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G9Num18" face="Warp Sans Bold" file="warpfont.ttf" height="18" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G9Num20" face="Warp Sans Bold" file="warpfont.ttf" height="20" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G9Num24" face="Warp Sans Bold" file="warpfont.ttf" height="24" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G9Num28" face="Warp Sans Bold" file="warpfont.ttf" height="28" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G9Num34" face="Warp Sans Bold" file="warpfont.ttf" height="34" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="2" shadow="false"/>
+<Font name="G52Hud15" face="Warp Sans Bold" file="warpfont.ttf" height="15" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud16" face="Warp Sans Bold" file="warpfont.ttf" height="16" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud17" face="Warp Sans Bold" file="warpfont.ttf" height="17" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud18" face="Warp Sans Bold" file="warpfont.ttf" height="18" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud20" face="Warp Sans Bold" file="warpfont.ttf" height="20" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud22" face="Warp Sans Bold" file="warpfont.ttf" height="22" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud24" face="Warp Sans Bold" file="warpfont.ttf" height="24" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud12" face="Warp Sans Bold" file="warpfont.ttf" height="12" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud28" face="Warp Sans Bold" file="warpfont.ttf" height="28" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G52Hud32" face="Warp Sans Bold" file="warpfont.ttf" height="32" texsize="512" antialias="true" hinting="false" autohinting="true" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G7Soft14" face="Warp Sans Bold" file="warpfont.ttf" height="14" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft15" face="Warp Sans Bold" file="warpfont.ttf" height="15" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft16" face="Warp Sans Bold" file="warpfont.ttf" height="16" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft17" face="Warp Sans Bold" file="warpfont.ttf" height="17" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft18" face="Warp Sans Bold" file="warpfont.ttf" height="18" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft20" face="Warp Sans Bold" file="warpfont.ttf" height="20" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft22" face="Warp Sans Bold" file="warpfont.ttf" height="22" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft24" face="Warp Sans Bold" file="warpfont.ttf" height="24" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft28" face="Warp Sans Bold" file="warpfont.ttf" height="28" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft32" face="Warp Sans Bold" file="warpfont.ttf" height="32" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft12" face="Warp Sans Bold" file="warpfont.ttf" height="12" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft13" face="Warp Sans Bold" file="warpfont.ttf" height="13" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft19" face="Warp Sans Bold" file="warpfont.ttf" height="19" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft21" face="Warp Sans Bold" file="warpfont.ttf" height="21" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft23" face="Warp Sans Bold" file="warpfont.ttf" height="23" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft25" face="Warp Sans Bold" file="warpfont.ttf" height="25" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft26" face="Warp Sans Bold" file="warpfont.ttf" height="26" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft30" face="Warp Sans Bold" file="warpfont.ttf" height="30" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft36" face="Warp Sans Bold" file="warpfont.ttf" height="36" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G7Soft40" face="Warp Sans Bold" file="warpfont.ttf" height="40" texsize="512" antialias="true" hinting="false" autohinting="true" outline="false" shadow="true" shadowsize="1"/>
+<Font name="G12Name15" face="Warp Names" file="warpnames.ttf" height="15" texsize="512" antialias="true" hinting="false" autohinting="false" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G12Name17" face="Warp Names" file="warpnames.ttf" height="17" texsize="512" antialias="true" hinting="false" autohinting="false" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G12Name19" face="Warp Names" file="warpnames.ttf" height="19" texsize="512" antialias="true" hinting="false" autohinting="false" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G12Name20" face="Warp Names" file="warpnames.ttf" height="20" texsize="512" antialias="true" hinting="false" autohinting="false" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G12Name24" face="Warp Names" file="warpnames.ttf" height="24" texsize="512" antialias="true" hinting="false" autohinting="false" outline="true" outlineSize="1" shadow="false"/>
+<Font name="G12Name28" face="Warp Names" file="warpnames.ttf" height="28" texsize="512" antialias="true" hinting="false" autohinting="false" outline="true" outlineSize="1" shadow="false"/>
+</Assets><Windows/></Interface>

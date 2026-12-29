@@ -1,0 +1,4106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Interface>
+  <Assets>
+    <!--classic-->
+<Texture name="G26RARCHMAGE" file="Media/RARCHMAGE.tga" />
+<Texture name="G26SARCHMAGE" file="Media/SARCHMAGE.tga" />
+<Texture name="G26RWARRIOR_PRIEST" file="Media/RWARRIOR_PRIEST.tga" />
+<Texture name="G26SWARRIOR_PRIEST" file="Media/SWARRIOR_PRIEST.tga" />
+<Texture name="G26RCHOSEN" file="Media/RCHOSEN.tga" />
+<Texture name="G26SCHOSEN" file="Media/SCHOSEN.tga" />
+<Texture name="G26RIRON_BREAKER" file="Media/RIRON_BREAKER.tga" />
+<Texture name="G26SIRON_BREAKER" file="Media/SIRON_BREAKER.tga" />
+<Texture name="G26RSLAYER" file="Media/RSLAYER.tga" />
+<Texture name="G26SSLAYER" file="Media/SSLAYER.tga" />
+<Texture name="G26RRUNE_PRIEST" file="Media/RRUNE_PRIEST.tga" />
+<Texture name="G26SRUNE_PRIEST" file="Media/SRUNE_PRIEST.tga" />
+<Texture name="G26RENGINEER" file="Media/RENGINEER.tga" />
+<Texture name="G26SENGINEER" file="Media/SENGINEER.tga" />
+<Texture name="G26RKNIGHT" file="Media/RKNIGHT.tga" />
+<Texture name="G26SKNIGHT" file="Media/SKNIGHT.tga" />
+<Texture name="G26RWITCH_HUNTER" file="Media/RWITCH_HUNTER.tga" />
+<Texture name="G26SWITCH_HUNTER" file="Media/SWITCH_HUNTER.tga" />
+<Texture name="G26RBRIGHT_WIZARD" file="Media/RBRIGHT_WIZARD.tga" />
+<Texture name="G26SBRIGHT_WIZARD" file="Media/SBRIGHT_WIZARD.tga" />
+<Texture name="G26RSWORDMASTER" file="Media/RSWORDMASTER.tga" />
+<Texture name="G26SSWORDMASTER" file="Media/SSWORDMASTER.tga" />
+<Texture name="G26RSHADOW_WARRIOR" file="Media/RSHADOW_WARRIOR.tga" />
+<Texture name="G26SSHADOW_WARRIOR" file="Media/SSHADOW_WARRIOR.tga" />
+<Texture name="G26RWHITE_LION" file="Media/RWHITE_LION.tga" />
+<Texture name="G26SWHITE_LION" file="Media/SWHITE_LION.tga" />
+<Texture name="G26RBLACK_ORC" file="Media/RBLACK_ORC.tga" />
+<Texture name="G26SBLACK_ORC" file="Media/SBLACK_ORC.tga" />
+<Texture name="G26RCHOPPA" file="Media/RCHOPPA.tga" />
+<Texture name="G26SCHOPPA" file="Media/SCHOPPA.tga" />
+<Texture name="G26RSHAMAN" file="Media/RSHAMAN.tga" />
+<Texture name="G26SSHAMAN" file="Media/SSHAMAN.tga" />
+<Texture name="G26RSQUIG_HERDER" file="Media/RSQUIG_HERDER.tga" />
+<Texture name="G26SSQUIG_HERDER" file="Media/SSQUIG_HERDER.tga" />
+<Texture name="G26RMARAUDER" file="Media/RMARAUDER.tga" />
+<Texture name="G26SMARAUDER" file="Media/SMARAUDER.tga" />
+<Texture name="G26RMAGUS" file="Media/RMAGUS.tga" />
+<Texture name="G26SMAGUS" file="Media/SMAGUS.tga" />
+<Texture name="G26RZEALOT" file="Media/RZEALOT.tga" />
+<Texture name="G26SZEALOT" file="Media/SZEALOT.tga" />
+<Texture name="G26RBLACKGUARD" file="Media/RBLACKGUARD.tga" />
+<Texture name="G26SBLACKGUARD" file="Media/SBLACKGUARD.tga" />
+<Texture name="G26RWITCH_ELF" file="Media/RWITCH_ELF.tga" />
+<Texture name="G26SWITCH_ELF" file="Media/SWITCH_ELF.tga" />
+<Texture name="G26RDISCIPLE" file="Media/RDISCIPLE.tga" />
+<Texture name="G26SDISCIPLE" file="Media/SDISCIPLE.tga" />
+<Texture name="G26RSORCERER" file="Media/RSORCERER.tga" />
+<Texture name="G26SSORCERER" file="Media/SSORCERER.tga" />
+<Texture name="G26RUNKNOWN" file="Media/RUNKNOWN.tga" />
+<Texture name="G26SUNKNOWN" file="Media/SUNKNOWN.tga" />
+<Texture name="G26RALLY" file="Media/RALLY.tga" />
+<Texture name="G26SALLY" file="Media/SALLY.tga" />
+<Texture name="G26RFOE" file="Media/RFOE.tga" />
+<Texture name="G26SFOE" file="Media/SFOE.tga" />
+<Texture name="G26EARCHMAGE" file="Media/EARCHMAGE.tga" />
+<Texture name="G26FARCHMAGE" file="Media/FARCHMAGE.tga" />
+<Texture name="G26EWARRIOR_PRIEST" file="Media/EWARRIOR_PRIEST.tga" />
+<Texture name="G26FWARRIOR_PRIEST" file="Media/FWARRIOR_PRIEST.tga" />
+<Texture name="G26ECHOSEN" file="Media/ECHOSEN.tga" />
+<Texture name="G26FCHOSEN" file="Media/FCHOSEN.tga" />
+<Texture name="G26EIRON_BREAKER" file="Media/EIRON_BREAKER.tga" />
+<Texture name="G26FIRON_BREAKER" file="Media/FIRON_BREAKER.tga" />
+<Texture name="G26ESLAYER" file="Media/ESLAYER.tga" />
+<Texture name="G26FSLAYER" file="Media/FSLAYER.tga" />
+<Texture name="G26ERUNE_PRIEST" file="Media/ERUNE_PRIEST.tga" />
+<Texture name="G26FRUNE_PRIEST" file="Media/FRUNE_PRIEST.tga" />
+<Texture name="G26EENGINEER" file="Media/EENGINEER.tga" />
+<Texture name="G26FENGINEER" file="Media/FENGINEER.tga" />
+<Texture name="G26EKNIGHT" file="Media/EKNIGHT.tga" />
+<Texture name="G26FKNIGHT" file="Media/FKNIGHT.tga" />
+<Texture name="G26EWITCH_HUNTER" file="Media/EWITCH_HUNTER.tga" />
+<Texture name="G26FWITCH_HUNTER" file="Media/FWITCH_HUNTER.tga" />
+<Texture name="G26EBRIGHT_WIZARD" file="Media/EBRIGHT_WIZARD.tga" />
+<Texture name="G26FBRIGHT_WIZARD" file="Media/FBRIGHT_WIZARD.tga" />
+<Texture name="G26ESWORDMASTER" file="Media/ESWORDMASTER.tga" />
+<Texture name="G26FSWORDMASTER" file="Media/FSWORDMASTER.tga" />
+<Texture name="G26ESHADOW_WARRIOR" file="Media/ESHADOW_WARRIOR.tga" />
+<Texture name="G26FSHADOW_WARRIOR" file="Media/FSHADOW_WARRIOR.tga" />
+<Texture name="G26EWHITE_LION" file="Media/EWHITE_LION.tga" />
+<Texture name="G26FWHITE_LION" file="Media/FWHITE_LION.tga" />
+<Texture name="G26EBLACK_ORC" file="Media/EBLACK_ORC.tga" />
+<Texture name="G26FBLACK_ORC" file="Media/FBLACK_ORC.tga" />
+<Texture name="G26ECHOPPA" file="Media/ECHOPPA.tga" />
+<Texture name="G26FCHOPPA" file="Media/FCHOPPA.tga" />
+<Texture name="G26ESHAMAN" file="Media/ESHAMAN.tga" />
+<Texture name="G26FSHAMAN" file="Media/FSHAMAN.tga" />
+<Texture name="G26ESQUIG_HERDER" file="Media/ESQUIG_HERDER.tga" />
+<Texture name="G26FSQUIG_HERDER" file="Media/FSQUIG_HERDER.tga" />
+<Texture name="G26EMARAUDER" file="Media/EMARAUDER.tga" />
+<Texture name="G26FMARAUDER" file="Media/FMARAUDER.tga" />
+<Texture name="G26EMAGUS" file="Media/EMAGUS.tga" />
+<Texture name="G26FMAGUS" file="Media/FMAGUS.tga" />
+<Texture name="G26EZEALOT" file="Media/EZEALOT.tga" />
+<Texture name="G26FZEALOT" file="Media/FZEALOT.tga" />
+<Texture name="G26EBLACKGUARD" file="Media/EBLACKGUARD.tga" />
+<Texture name="G26FBLACKGUARD" file="Media/FBLACKGUARD.tga" />
+<Texture name="G26EWITCH_ELF" file="Media/EWITCH_ELF.tga" />
+<Texture name="G26FWITCH_ELF" file="Media/FWITCH_ELF.tga" />
+<Texture name="G26EDISCIPLE" file="Media/EDISCIPLE.tga" />
+<Texture name="G26FDISCIPLE" file="Media/FDISCIPLE.tga" />
+<Texture name="G26ESORCERER" file="Media/ESORCERER.tga" />
+<Texture name="G26FSORCERER" file="Media/FSORCERER.tga" />
+<Texture name="G26EUNKNOWN" file="Media/EUNKNOWN.tga" />
+<Texture name="G26FUNKNOWN" file="Media/FUNKNOWN.tga" />
+<Texture name="G26EALLY" file="Media/EALLY.tga" />
+<Texture name="G26FALLY" file="Media/FALLY.tga" />
+<Texture name="G26EFOE" file="Media/EFOE.tga" />
+<Texture name="G26FFOE" file="Media/FFOE.tga" />
+<Texture name="G26LevelF" file="Media/LevelF.tga" />
+<Texture name="G26LevelE" file="Media/LevelE.tga" />
+<Texture name="G26Orb0" file="Media/Orb0.tga" />
+<Texture name="G26Orb1" file="Media/Orb1.tga" />
+<Texture name="G26Orb2" file="Media/Orb2.tga" />
+<Texture name="G26Orb3" file="Media/Orb3.tga" />
+<Texture name="G26Orb4" file="Media/Orb4.tga" />
+<Texture name="G26Fill19" file="Media/Fill19.tga" />
+<Texture name="G26TipA" file="Media/TipA.tga" />
+<Texture name="G26TipM" file="Media/TipM.tga" />
+<Texture name="G26TipT" file="Media/TipT.tga" />
+<Texture name="G26TipB" file="Media/TipB.tga" />
+<Texture name="G26CapL" file="Media/CapL.tga" />
+<Texture name="G26CapM" file="Media/CapM.tga" />
+<Texture name="G26CapP" file="Media/CapP.tga" />
+<Texture name="G26CapS" file="Media/CapS.tga" />
+<Texture name="G26CapLLine" file="Media/CapLLine.tga" />
+<Texture name="G26CapMLine" file="Media/CapMLine.tga" />
+<Texture name="G26CapPLine" file="Media/CapPLine.tga" />
+<Texture name="G26CapSLine" file="Media/CapSLine.tga" />
+<Texture name="G26Well19" file="Media/Well19.tga" />
+<!--/classic-->
+<Texture name="G925Cross" file="Media/G925Cross.tga" />
+    <Texture name="G925Exit" file="Media/G925Exit.tga" />
+    <Texture name="G925Logout" file="Media/G925Logout.tga" />
+    <Texture name="G925Keys" file="Media/G925Keys.tga" />
+
+    <Texture name="G924Mist" file="Media/G924Mist.tga" />
+    <Texture name="G922Shadow" file="Media/G922Shadow.tga" />
+    <Texture name="G920Quest" file="Media/G920Quest.tga" />
+    <Texture name="G920Pvp" file="Media/G920Pvp.tga" />
+    <Texture name="G920Done" file="Media/G920Done.tga" />
+    <Texture name="G920Check" file="Media/G920Check.tga" />
+    <Texture name="G920Fold" file="Media/G920Fold.tga" />
+    <Texture name="G920Open" file="Media/G920Open.tga" />
+    <Texture name="G919AlertTex" file="Media/G919Alert.tga" />
+    <Texture name="G919RailTex" file="Media/G919Rail.tga" />
+    <Texture name="G5Abilities" file="Media/Abilities.tga" />
+    <Texture name="G5BackPack" file="Media/BackPack.tga" />
+    <Texture name="G5Character" file="Media/Character.tga" />
+    <Texture name="G5Coin" file="Media/Coin.tga" />
+    <Texture name="G5CustomizeInterface" file="Media/CustomizeInterface.tga" />
+    <Texture name="G5Enemy" file="Media/Enemy.tga" />
+    <Texture name="G5Friend" file="Media/Friend.tga" />
+    <Texture name="G5GuildF" file="Media/GuildF.tga" />
+    <Texture name="G5Hostile" file="Media/Hostile.tga" />
+    <Texture name="G5Lock" file="Media/Lock.tga" />
+    <Texture name="G5MainMenu" file="Media/MainMenu.tga" />
+    <Texture name="G5OpenParty" file="Media/OpenParty.tga" />
+    <Texture name="G5PALLY" file="Media/PALLY.tga" />
+    <Texture name="G5PARCHMAGE" file="Media/PARCHMAGE.tga" />
+    <Texture name="G5PBLACKGUARD" file="Media/PBLACKGUARD.tga" />
+    <Texture name="G5PBLACK_ORC" file="Media/PBLACK_ORC.tga" />
+    <Texture name="G5PBRIGHT_WIZARD" file="Media/PBRIGHT_WIZARD.tga" />
+    <Texture name="G5PCHOPPA" file="Media/PCHOPPA.tga" />
+    <Texture name="G5PCHOSEN" file="Media/PCHOSEN.tga" />
+    <Texture name="G5PDISCIPLE" file="Media/PDISCIPLE.tga" />
+    <Texture name="G5PENGINEER" file="Media/PENGINEER.tga" />
+    <Texture name="G5PFOE" file="Media/PFOE.tga" />
+    <Texture name="G5PIRON_BREAKER" file="Media/PIRON_BREAKER.tga" />
+    <Texture name="G5PKNIGHT" file="Media/PKNIGHT.tga" />
+    <Texture name="G5PMAGUS" file="Media/PMAGUS.tga" />
+    <Texture name="G5PMARAUDER" file="Media/PMARAUDER.tga" />
+    <Texture name="G5PRUNE_PRIEST" file="Media/PRUNE_PRIEST.tga" />
+    <Texture name="G5PSHADOW_WARRIOR" file="Media/PSHADOW_WARRIOR.tga" />
+    <Texture name="G5PSHAMAN" file="Media/PSHAMAN.tga" />
+    <Texture name="G5PSLAYER" file="Media/PSLAYER.tga" />
+    <Texture name="G5PSORCERER" file="Media/PSORCERER.tga" />
+    <Texture name="G5PSQUIG_HERDER" file="Media/PSQUIG_HERDER.tga" />
+    <Texture name="G5PSWORDMASTER" file="Media/PSWORDMASTER.tga" />
+    <Texture name="G5PUNKNOWN" file="Media/PUNKNOWN.tga" />
+    <Texture name="G5PWARRIOR_PRIEST" file="Media/PWARRIOR_PRIEST.tga" />
+    <Texture name="G5PWHITE_LION" file="Media/PWHITE_LION.tga" />
+    <Texture name="G5PWITCH_ELF" file="Media/PWITCH_ELF.tga" />
+    <Texture name="G5PWITCH_HUNTER" file="Media/PWITCH_HUNTER.tga" />
+    <Texture name="G5PZEALOT" file="Media/PZEALOT.tga" />
+    <Texture name="G5Queue" file="Media/Queue.tga" />
+    <Texture name="G5Rail" file="Media/Rail.tga" />
+    <Texture name="G5Skull" file="Media/Skull.tga" />
+    <Texture name="G5Solid" file="Media/Solid.tga" />
+    <Texture name="G5ToK" file="Media/ToK.tga" />
+    <Texture name="G54HelpElement" file="Media/HelpElement.tga" />
+    <Texture name="G54Guild" file="Media/Guild.tga" />
+    <Texture name="G64Idle" file="Media/G64Idle.tga" />
+    <Texture name="G64Hover" file="Media/G64Hover.tga" />
+    <Texture name="G64Down" file="Media/G64Down.tga" />
+    <Texture name="G64Focus" file="Media/G64Focus.tga" />
+    <Texture name="G67Closed" file="Media/G67Closed.tga" />
+    <Texture name="G67Open" file="Media/G67Open.tga" />
+    <Texture name="G916ShadeT" file="Media/G916ShadeT.tga" />
+    <Texture name="G916ShadeB" file="Media/G916ShadeB.tga" />
+    <Texture name="G916ShadeL" file="Media/G916ShadeL.tga" />
+    <Texture name="G916ShadeR" file="Media/G916ShadeR.tga" />
+    <Texture name="G916ShadeTL" file="Media/G916ShadeTL.tga" />
+    <Texture name="G916ShadeTR" file="Media/G916ShadeTR.tga" />
+    <Texture name="G916ShadeBL" file="Media/G916ShadeBL.tga" />
+    <Texture name="G916ShadeBR" file="Media/G916ShadeBR.tga" />
+    <Texture name="G68Shadow" file="Media/G68Shadow.tga" />
+    <Texture name="G11Logo" file="Media/G11Logo.tga" />
+    <Texture name="G13Bar" file="Media/G13Bar.tga" />
+    <Texture name="G13Frame" file="Media/G13Frame.tga" />
+    <Texture name="G12Word" file="Media/G12Word.tga" />
+    <Texture name="G12Glow" file="Media/G12Glow.tga" />
+    <Texture name="G11Shade" file="Media/G11Shade.tga" />
+    <Texture name="G9Knob" file="Media/G9Knob.tga" />
+    <Texture name="G9Pill" file="Media/G9Pill.tga" />
+    <Texture name="G9Fade" file="Media/G9Fade.tga" />
+    <Texture name="G9Assist" file="Media/G9Assist.tga" />
+    <Texture name="G9Chain" file="Media/G9Chain.tga" />
+    <Texture name="G9Star" file="Media/G9Star.tga" />
+    <Texture name="G7Shade" file="Media/G7Shade.tga" />
+    <Texture name="G7Haze" file="Media/G7Haze.tga" />
+  </Assets>
+  <Windows>
+    <Window name="G5Unit" layer="secondary" handleinput="false" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="240" y="52" />
+      </Size>
+      <Windows>
+        <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="52" y="52" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="128" y="128" />
+        </DynamicImage>
+        <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="130" y="24" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="54" y="-1" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="54" y="22" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="186" y="0" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentTrack" texture="G5Rail" layer="background" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="186" y="12" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="54" y="22" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="256" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="1" y="8" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="57" y="24" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentMark" texture="G5Hostile" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="12" y="13" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="242" y="21" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentAPTrack" texture="G5Solid" layer="background" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="186" y="5" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="54" y="32" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="9" g="12" b="17" />
+        </DynamicImage>
+        <DynamicImage name="$parentAP" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="180" y="2" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="57" y="33" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <Label name="$parentClass" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="183" y="16" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="55" y="36" />
+            </Anchor>
+          </Anchors>
+        </Label>
+      </Windows>
+    </Window>
+    <Window name="G5Plate" layer="secondary" handleinput="false" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="218" y="42" />
+      </Size>
+      <Windows>
+        <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="42" y="42" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="128" y="128" />
+        </DynamicImage>
+        <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="146" y="24" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="44" y="-1" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="48" y="22" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="170" y="19" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentTrack" texture="G5Rail" layer="background" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="126" y="11" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="44" y="24" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="256" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="1" y="7" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="46" y="26" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentMark" texture="G5Hostile" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="12" y="13" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="196" y="4" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+      </Windows>
+    </Window>
+    <Window name="G5EdgePlate" layer="secondary" handleinput="false" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="218" y="42" />
+      </Size>
+      <Windows>
+        <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="42" y="42" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="128" y="128" />
+        </DynamicImage>
+        <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="146" y="24" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="44" y="-1" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="48" y="22" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="170" y="19" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentTrack" texture="G5Rail" layer="background" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="126" y="11" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="44" y="24" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="256" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="1" y="7" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="46" y="26" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentMark" texture="G5Hostile" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="12" y="13" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="196" y="4" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentArrow1" texture="G5Solid" layer="overlay" handleinput="false">
+          <Size>
+            <AbsPoint x="2" y="2" />
+          </Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentArrow2" texture="G5Solid" layer="overlay" handleinput="false">
+          <Size>
+            <AbsPoint x="2" y="2" />
+          </Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentArrow3" texture="G5Solid" layer="overlay" handleinput="false">
+          <Size>
+            <AbsPoint x="2" y="2" />
+          </Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentArrow4" texture="G5Solid" layer="overlay" handleinput="false">
+          <Size>
+            <AbsPoint x="2" y="2" />
+          </Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentArrow5" texture="G5Solid" layer="overlay" handleinput="false">
+          <Size>
+            <AbsPoint x="2" y="2" />
+          </Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentArrow6" texture="G5Solid" layer="overlay" handleinput="false">
+          <Size>
+            <AbsPoint x="2" y="2" />
+          </Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentArrow7" texture="G5Solid" layer="overlay" handleinput="false">
+          <Size>
+            <AbsPoint x="2" y="2" />
+          </Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+      </Windows>
+    </Window>
+    <Window name="G17Pin" layer="default" handleinput="false" movable="false" popable="false" sticky="false" savesettings="false">
+      <Size>
+        <AbsPoint x="40" y="40" />
+      </Size>
+      <Anchors>
+        <Anchor point="center" relativePoint="center" relativeTo="Root">
+          <AbsPoint x="0" y="0" />
+        </Anchor>
+      </Anchors>
+    </Window>
+    <Window name="G5Pin" layer="secondary" handleinput="false" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="1" y="1" />
+      </Size>
+    </Window>
+    <Window name="G5Cast" layer="secondary" handleinput="false" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="280" y="36" />
+      </Size>
+      <Windows>
+        <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="169" y="23" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="40" y="0" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="65" y="23" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="212" y="0" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentTrack" texture="G5Rail" layer="background" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="240" y="10" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="40" y="24" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="256" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentBar" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="1" y="6" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="42" y="26" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <DynamicImage name="$parentIcon" texture="G5Character" layer="secondary" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="33" y="33" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="1" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+      </Windows>
+    </Window>
+    <Window name="G5Auras" layer="secondary" handleinput="false" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="240" y="45" />
+      </Size>
+      <Windows>
+        <Window name="$parentSlot1" layer="secondary" handleinput="false" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="30" y="45" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBase" texture="G13Frame" layer="background" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="1" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+              <TintColor r="10" g="12" b="17" />
+            </DynamicImage>
+            <DynamicImage name="$parentIcon" texture="G5Abilities" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="26" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="2" y="1" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+            <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="center" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="28" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentCount" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="9" />
+                </Anchor>
+              </Anchors>
+            </Label>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot2" layer="secondary" handleinput="false" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="30" y="45" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="30" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBase" texture="G13Frame" layer="background" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="1" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+              <TintColor r="10" g="12" b="17" />
+            </DynamicImage>
+            <DynamicImage name="$parentIcon" texture="G5Abilities" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="26" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="2" y="1" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+            <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="center" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="28" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentCount" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="9" />
+                </Anchor>
+              </Anchors>
+            </Label>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot3" layer="secondary" handleinput="false" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="30" y="45" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="60" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBase" texture="G13Frame" layer="background" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="1" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+              <TintColor r="10" g="12" b="17" />
+            </DynamicImage>
+            <DynamicImage name="$parentIcon" texture="G5Abilities" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="26" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="2" y="1" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+            <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="center" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="28" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentCount" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="9" />
+                </Anchor>
+              </Anchors>
+            </Label>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot4" layer="secondary" handleinput="false" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="30" y="45" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="90" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBase" texture="G13Frame" layer="background" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="1" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+              <TintColor r="10" g="12" b="17" />
+            </DynamicImage>
+            <DynamicImage name="$parentIcon" texture="G5Abilities" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="26" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="2" y="1" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+            <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="center" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="28" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentCount" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="9" />
+                </Anchor>
+              </Anchors>
+            </Label>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot5" layer="secondary" handleinput="false" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="30" y="45" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="120" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBase" texture="G13Frame" layer="background" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="1" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+              <TintColor r="10" g="12" b="17" />
+            </DynamicImage>
+            <DynamicImage name="$parentIcon" texture="G5Abilities" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="26" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="2" y="1" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+            <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="center" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="28" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentCount" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="9" />
+                </Anchor>
+              </Anchors>
+            </Label>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot6" layer="secondary" handleinput="false" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="30" y="45" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="150" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBase" texture="G13Frame" layer="background" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="1" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+              <TintColor r="10" g="12" b="17" />
+            </DynamicImage>
+            <DynamicImage name="$parentIcon" texture="G5Abilities" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="26" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="2" y="1" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+            <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="center" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="28" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentCount" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="9" />
+                </Anchor>
+              </Anchors>
+            </Label>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot7" layer="secondary" handleinput="false" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="30" y="45" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="180" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBase" texture="G13Frame" layer="background" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="1" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+              <TintColor r="10" g="12" b="17" />
+            </DynamicImage>
+            <DynamicImage name="$parentIcon" texture="G5Abilities" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="26" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="2" y="1" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+            <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="center" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="28" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentCount" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="9" />
+                </Anchor>
+              </Anchors>
+            </Label>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot8" layer="secondary" handleinput="false" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="30" y="45" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="210" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBase" texture="G13Frame" layer="background" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="1" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+              <TintColor r="10" g="12" b="17" />
+            </DynamicImage>
+            <DynamicImage name="$parentIcon" texture="G5Abilities" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="26" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="2" y="1" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+            <Label name="$parentTime" layer="overlay" font="font_clear_small_bold" textalign="center" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="28" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentCount" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="30" y="17" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="9" />
+                </Anchor>
+              </Anchors>
+            </Label>
+          </Windows>
+        </Window>
+      </Windows>
+    </Window>
+    <Window name="G5Launcher" layer="popup" handleinput="true" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="38" y="38" />
+      </Size>
+      <Anchors>
+        <Anchor point="topright" relativePoint="topright" relativeTo="Root">
+          <AbsPoint x="-10" y="242" />
+        </Anchor>
+      </Anchors>
+      <EventHandlers>
+        <EventHandler event="OnLButtonUp" function="WarpUI.toggle" />
+      </EventHandlers>
+      <Windows>
+        <DynamicImage name="$parentSymbol" texture="G11Logo" layer="default" handleinput="false" alpha="1">
+          <Size>
+            <AbsPoint x="38" y="38" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="128" y="128" />
+        </DynamicImage>
+      </Windows>
+    </Window>
+    <Window name="G5Data" layer="secondary" handleinput="false" savesettings="false">
+      <Size>
+        <AbsPoint x="1080" y="38" />
+      </Size>
+      <Windows>
+        <DynamicImage name="$parentBG" layer="background" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="1080" y="38" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="15" g="18" b="22" />
+        </DynamicImage>
+        <DynamicImage name="$parentEdge" layer="default" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="1080" y="1" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="53" g="59" b="66" />
+        </DynamicImage>
+        <Label name="$parentLevel" layer="overlay" handleinput="false" font="G52Hud16" textalign="leftcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="51" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="20" y="1" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentLevelPct" layer="overlay" handleinput="false" font="G52Hud16" textalign="rightcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="75" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="69" y="1" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentXPTrack" layer="default" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="124" y="3" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="20" y="31" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="52" g="56" b="65" />
+        </DynamicImage>
+        <DynamicImage name="$parentXP" layer="overlay" handleinput="false" texture="G13Bar">
+          <Size>
+            <AbsPoint x="50" y="3" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="20" y="31" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <Label name="$parentRank" layer="overlay" handleinput="false" font="G52Hud16" textalign="leftcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="51" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="162" y="1" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentRankPct" layer="overlay" handleinput="false" font="G52Hud16" textalign="rightcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="75" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="211" y="1" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentRPTrack" layer="default" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="124" y="3" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="162" y="31" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="52" g="56" b="65" />
+        </DynamicImage>
+        <DynamicImage name="$parentRP" layer="overlay" handleinput="false" texture="G13Bar">
+          <Size>
+            <AbsPoint x="50" y="3" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="162" y="31" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+        </DynamicImage>
+        <Window name="$parentKey1" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="378" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentKey2" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="414" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentKey3" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="450" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentKey4" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="486" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentKey5" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="522" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentKey6" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="558" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentKey7" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="594" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentKey8" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="630" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentKey9" layer="secondary" handleinput="true">
+          <Size>
+            <AbsPoint x="36" y="36" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="666" y="1" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnLButtonUp" function="WarpUI.menuClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.menuAlt" />
+            <EventHandler event="OnMouseOver" function="WarpUI.menuEnter" />
+            <EventHandler event="OnMouseOverEnd" function="WarpUI.menuLeave" />
+          </EventHandlers>
+          <Windows>
+            <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G5MainMenu">
+              <Size>
+                <AbsPoint x="20" y="20" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="8" y="8" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="64" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <DynamicImage name="$parentCoin" layer="default" handleinput="false" texture="G5Coin">
+          <Size>
+            <AbsPoint x="18" y="18" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="780" y="10" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <Label name="$parentMoney" layer="overlay" handleinput="false" font="G52Hud16" textalign="leftcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="145" y="38" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="806" y="0" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentClock" layer="overlay" handleinput="false" font="G52Hud16" textalign="rightcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="62" y="38" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="998" y="0" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentSep" layer="default" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="1" y="16" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="974" y="11" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="63" g="68" b="76" />
+        </DynamicImage>
+        <Label name="$parentTip" layer="overlay" handleinput="false" font="G52Hud16" textalign="center" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="360" y="26" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="360" y="-28" />
+            </Anchor>
+          </Anchors>
+        </Label>
+      </Windows>
+    </Window>
+    <Window name="G54Map" layer="secondary" handleinput="false" savesettings="false">
+      <Size>
+        <AbsPoint x="304" y="231" />
+      </Size>
+      <Windows>
+        <DynamicImage name="$parentSoftT" texture="G916ShadeT" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftB" texture="G916ShadeB" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftLeft" texture="G916ShadeL" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftR" texture="G916ShadeR" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftTL" texture="G916ShadeTL" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftTR" texture="G916ShadeTR" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftBL" texture="G916ShadeBL" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftBR" texture="G916ShadeBR" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentFrame" layer="background" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="304" y="184" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="13" g="16" b="20" />
+        </DynamicImage>
+        <MapDisplay name="$parentSurface" layer="default" handleinput="true" pinTexture="map_markers01" shape="square" gutterIcon="39" movable="false">
+          <Size>
+            <AbsPoint x="300" y="180" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="2" y="2" />
+            </Anchor>
+          </Anchors>
+          <EventHandlers>
+            <EventHandler event="OnMouseWheel" function="WarpUI.mapWheel" />
+            <EventHandler event="OnLButtonUp" function="WarpUI.mapClick" />
+            <EventHandler event="OnRButtonUp" function="WarpUI.mapQueue" />
+            <EventHandler event="OnPointMouseOver" function="WarpUI.mapPin" />
+          </EventHandlers>
+        </MapDisplay>
+        <Label name="$parentZone" layer="overlay" handleinput="false" font="G52Hud16" textalign="center" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="304" y="26" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="185" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentMeter" layer="overlay" handleinput="false" font="G52Hud14" textalign="center" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="304" y="20" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="209" />
+            </Anchor>
+          </Anchors>
+        </Label>
+      </Windows>
+    </Window>
+    <Window name="G54MapSample" layer="secondary" handleinput="false" savesettings="false">
+      <Size>
+        <AbsPoint x="204" y="122" />
+      </Size>
+      <Windows>
+        <DynamicImage name="$parentSoftT" texture="G916ShadeT" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftB" texture="G916ShadeB" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftLeft" texture="G916ShadeL" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftR" texture="G916ShadeR" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftTL" texture="G916ShadeTL" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftTR" texture="G916ShadeTR" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftBL" texture="G916ShadeBL" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentSoftBR" texture="G916ShadeBR" layer="background" handleinput="false">
+          <Size><AbsPoint x="8" y="8" /></Size>
+          <TexCoords x="0" y="0" />
+          <TexDims x="32" y="32" />
+        </DynamicImage>
+        <DynamicImage name="$parentBG" layer="default" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="204" y="78" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="35" g="42" b="47" />
+        </DynamicImage>
+        <Label name="$parentZone" layer="overlay" handleinput="false" font="G52Hud16" textalign="center" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="204" y="24" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="78" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentTitle" layer="overlay" handleinput="false" font="G52Hud16" textalign="center" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="204" y="78" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentMeter" layer="overlay" handleinput="false" font="G52Hud14" textalign="center" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="204" y="20" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="102" />
+            </Anchor>
+          </Anchors>
+        </Label>
+      </Windows>
+    </Window>
+    <Window name="G54ChatSample" layer="secondary" handleinput="false" savesettings="false">
+      <Size>
+        <AbsPoint x="450" y="88" />
+      </Size>
+      <Windows>
+        <Label name="$parentLine0" layer="overlay" handleinput="false" font="G52Hud16" textalign="leftcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="437" y="26" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="6" y="0" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentLine1" layer="overlay" handleinput="false" font="G52Hud16" textalign="leftcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="437" y="26" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="6" y="27" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentLine2" layer="overlay" handleinput="false" font="G52Hud16" textalign="leftcenter" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="437" y="26" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="6" y="54" />
+            </Anchor>
+          </Anchors>
+        </Label>
+      </Windows>
+    </Window>
+    <Window name="G54Tab" layer="overlay" handleinput="true">
+      <Anchors>
+        <Anchor point="topleft" relativeTo="" relativePoint="topleft" />
+        <Anchor point="bottomright" relativeTo="" relativePoint="bottomright" />
+      </Anchors>
+      <EventHandlers>
+        <EventHandler event="OnLButtonUp" function="WarpUI.tabLButtonUp" />
+        <EventHandler event="OnRButtonUp" function="WarpUI.tabRButtonUp" />
+        <EventHandler event="OnMouseOver" function="WarpUI.tabMouseOver" />
+        <EventHandler event="OnMouseOverEnd" function="WarpUI.tabMouseOverEnd" />
+      </EventHandlers>
+      <Windows>
+        <Label name="$parentCaption" font="G52Hud16" textalign="center" handleinput="false" wordwrap="false" textAutoFitMinScale="0.85">
+          <Anchors>
+            <Anchor point="topleft" relativeTo="" relativePoint="topleft">
+              <AbsPoint x="3" y="-2" />
+            </Anchor>
+            <Anchor point="bottomright" relativeTo="" relativePoint="bottomright">
+              <AbsPoint x="-3" y="-2" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <FullResizeImage name="$parentMark" inherits="EA_FullResizeImage_TintableSolidBackground" handleinput="false">
+          <Size>
+            <AbsPoint x="18" y="2" />
+          </Size>
+          <Anchors>
+            <Anchor point="bottom" relativeTo="" relativePoint="bottom">
+              <AbsPoint x="0" y="-3" />
+            </Anchor>
+          </Anchors>
+        </FullResizeImage>
+      </Windows>
+    </Window>
+    <Window name="G6PartyTemplate" layer="secondary" skipinput="true" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="194" y="185" />
+      </Size>
+      <Windows>
+        <Window name="$parentSlot1" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="191" y="34" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="191" y="34" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="32" y="32" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="113" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="148" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="26" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot2" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="191" y="34" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="37" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="191" y="34" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="32" y="32" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="113" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="148" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="26" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot3" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="191" y="34" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="74" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="191" y="34" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="32" y="32" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="113" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="148" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="26" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot4" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="191" y="34" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="111" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="191" y="34" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="32" y="32" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="113" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="148" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="26" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot5" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="191" y="34" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="148" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="191" y="34" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="32" y="32" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="113" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="26" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="148" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="36" y="26" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+      </Windows>
+    </Window>
+    <Window name="G6WarbandTemplate" layer="secondary" skipinput="true" movable="false" savesettings="false">
+      <Size>
+        <AbsPoint x="568" y="198" />
+      </Size>
+      <Windows>
+        <Window name="$parentSlot1" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot2" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="33" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot3" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="66" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot4" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="99" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot5" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="132" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot6" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="165" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot7" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="142" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot8" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="142" y="33" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot9" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="142" y="66" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot10" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="142" y="99" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot11" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="142" y="132" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot12" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="142" y="165" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot13" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="284" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot14" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="284" y="33" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot15" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="284" y="66" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot16" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="284" y="99" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot17" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="284" y="132" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot18" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="284" y="165" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot19" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="426" y="0" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot20" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="426" y="33" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot21" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="426" y="66" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot22" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="426" y="99" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot23" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="426" y="132" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+        <Window name="$parentSlot24" layer="default" handleinput="true" movable="false" savesettings="false">
+          <Size>
+            <AbsPoint x="139" y="30" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="426" y="165" />
+            </Anchor>
+          </Anchors>
+          <Windows>
+            <DynamicImage name="$parentBack" texture="G5Solid" layer="background" handleinput="false" alpha="0.86">
+              <Size>
+                <AbsPoint x="139" y="30" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+              <TintColor r="16" g="20" b="26" />
+            </DynamicImage>
+            <DynamicImage name="$parentBadge" texture="G5PUNKNOWN" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="28" y="28" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="0" y="0" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="128" y="128" />
+            </DynamicImage>
+            <Label name="$parentName" layer="overlay" font="font_clear_small_bold" textalign="leftcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="66" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <Label name="$parentHP" layer="overlay" font="font_clear_small_bold" textalign="rightcenter" textAutoFitMinScale=".75" handleinput="false" warnOnTextCropped="false">
+              <Size>
+                <AbsPoint x="40" y="22" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="96" y="0" />
+                </Anchor>
+              </Anchors>
+            </Label>
+            <DynamicImage name="$parentLife" texture="G13Bar" layer="default" handleinput="false" alpha="1">
+              <Size>
+                <AbsPoint x="1" y="5" />
+              </Size>
+              <Anchors>
+                <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+                  <AbsPoint x="31" y="22" />
+                </Anchor>
+              </Anchors>
+              <TexCoords x="0" y="0" />
+              <TexDims x="64" y="16" />
+            </DynamicImage>
+          </Windows>
+        </Window>
+      </Windows>
+    </Window>
+    <Window name="G64Sample" handleinput="false" savesettings="false">
+      <Size>
+        <AbsPoint x="384" y="64" />
+      </Size>
+      <Windows>
+        <DynamicImage name="$parentIcon1" handleinput="false" layer="default" texture="G5Abilities">
+          <Size>
+            <AbsPoint x="56" y="56" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="4" y="4" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <DynamicImage name="$parentMask1" handleinput="false" layer="default" texture="G64Idle">
+          <Size>
+            <AbsPoint x="64" y="64" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <Label name="$parentKey1" handleinput="false" layer="overlay" font="G52Hud16" textalign="rightcenter">
+          <Size>
+            <AbsPoint x="40" y="20" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="17" y="5" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentIcon2" handleinput="false" layer="default" texture="G5Abilities">
+          <Size>
+            <AbsPoint x="56" y="56" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="68" y="4" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <DynamicImage name="$parentMask2" handleinput="false" layer="default" texture="G64Idle">
+          <Size>
+            <AbsPoint x="64" y="64" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="64" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <Label name="$parentKey2" handleinput="false" layer="overlay" font="G52Hud16" textalign="rightcenter">
+          <Size>
+            <AbsPoint x="40" y="20" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="81" y="5" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentIcon3" handleinput="false" layer="default" texture="G5Abilities">
+          <Size>
+            <AbsPoint x="56" y="56" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="132" y="4" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <DynamicImage name="$parentMask3" handleinput="false" layer="default" texture="G64Hover">
+          <Size>
+            <AbsPoint x="64" y="64" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="128" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <Label name="$parentKey3" handleinput="false" layer="overlay" font="G52Hud16" textalign="rightcenter">
+          <Size>
+            <AbsPoint x="40" y="20" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="145" y="5" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentIcon4" handleinput="false" layer="default" texture="G5Abilities">
+          <Size>
+            <AbsPoint x="56" y="56" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="196" y="4" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <DynamicImage name="$parentMask4" handleinput="false" layer="default" texture="G64Idle">
+          <Size>
+            <AbsPoint x="64" y="64" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="192" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <Label name="$parentKey4" handleinput="false" layer="overlay" font="G52Hud16" textalign="rightcenter">
+          <Size>
+            <AbsPoint x="40" y="20" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="209" y="5" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentIcon5" handleinput="false" layer="default" texture="G5Abilities">
+          <Size>
+            <AbsPoint x="56" y="56" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="260" y="4" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <DynamicImage name="$parentMask5" handleinput="false" layer="default" texture="G64Down">
+          <Size>
+            <AbsPoint x="64" y="64" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="256" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <Label name="$parentKey5" handleinput="false" layer="overlay" font="G52Hud16" textalign="rightcenter">
+          <Size>
+            <AbsPoint x="40" y="20" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="273" y="5" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <DynamicImage name="$parentIcon6" handleinput="false" layer="default" texture="G5Abilities">
+          <Size>
+            <AbsPoint x="56" y="56" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="324" y="4" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <DynamicImage name="$parentMask6" handleinput="false" layer="default" texture="G64Idle">
+          <Size>
+            <AbsPoint x="64" y="64" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="320" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <Label name="$parentKey6" handleinput="false" layer="overlay" font="G52Hud16" textalign="rightcenter">
+          <Size>
+            <AbsPoint x="40" y="20" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="337" y="5" />
+            </Anchor>
+          </Anchors>
+        </Label>
+        <Label name="$parentTime" handleinput="false" layer="overlay" font="G52Hud20" textalign="center">
+          <Size>
+            <AbsPoint x="64" y="26" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativePoint="topleft" relativeTo="$parent">
+              <AbsPoint x="256" y="19" />
+            </Anchor>
+          </Anchors>
+        </Label>
+      </Windows>
+    </Window>
+    <Window name="G67LockButton" layer="overlay" handleinput="true" savesettings="false" movable="false">
+      <Size>
+        <AbsPoint x="144" y="34" />
+      </Size>
+      <EventHandlers>
+        <EventHandler event="OnMouseOver" function="WarpUI.lockEnter" />
+        <EventHandler event="OnMouseOverEnd" function="WarpUI.lockLeave" />
+        <EventHandler event="OnLButtonUp" function="WarpUI.lockClick" />
+      </EventHandlers>
+      <Windows>
+        <DynamicImage name="$parentBG" layer="background" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="144" y="34" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativeTo="$parent" relativePoint="topleft">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="16" g="20" b="26" />
+        </DynamicImage>
+        <DynamicImage name="$parentLine" layer="default" handleinput="false" texture="G5Solid">
+          <Size>
+            <AbsPoint x="144" y="1" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativeTo="$parent" relativePoint="topleft">
+              <AbsPoint x="0" y="0" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="16" />
+          <TintColor r="199" g="168" b="111" />
+        </DynamicImage>
+        <DynamicImage name="$parentIcon" layer="default" handleinput="false" texture="G67Closed">
+          <Size>
+            <AbsPoint x="22" y="22" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativeTo="$parent" relativePoint="topleft">
+              <AbsPoint x="9" y="6" />
+            </Anchor>
+          </Anchors>
+          <TexCoords x="0" y="0" />
+          <TexDims x="64" y="64" />
+        </DynamicImage>
+        <Label name="$parentLabel" layer="overlay" handleinput="false" font="G52Hud16" textalign="center" wordwrap="false" textAutoFitMinScale=".7" warnOnTextCropped="false">
+          <Size>
+            <AbsPoint x="106" y="34" />
+          </Size>
+          <Anchors>
+            <Anchor point="topleft" relativeTo="$parent" relativePoint="topleft">
+              <AbsPoint x="32" y="0" />
+            </Anchor>
+          </Anchors>
+        </Label>
+      </Windows>
+    </Window>
+  </Windows>
+</Interface>

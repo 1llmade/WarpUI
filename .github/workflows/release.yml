@@ -1,0 +1,16 @@
+# Push a tag like v0.24.0 and GitHub makes the release with the install ZIP.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: zip -qr "WarpUI-${GITHUB_REF_NAME#v}.zip" Interface CREDITS.md
+      - run: gh release create "$GITHUB_REF_NAME" "WarpUI-${GITHUB_REF_NAME#v}.zip" --title "WarpUI ${GITHUB_REF_NAME#v}" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
