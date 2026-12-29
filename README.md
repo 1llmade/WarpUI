@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/logo.png" alt="WarpUI" width="520"></p>
 
+<p align="center"><a href="https://discord.gg/feu7Gdr3"><img src="docs/discord.png" alt="Join the WarpUI Discord" width="300"></a></p>
+
 A clean interface for **Warhammer Online: Return of Reckoning**. It replaces the health frames, nameplates, group, cast bar, chat, map, bags and more, and needs no other addon.
 
 ![WarpUI in a fight on the Blighted Isle](docs/screenshot.jpg)
@@ -82,7 +84,7 @@ The pictures in this part are drawn from the addon's own files outside the game.
 
 ## Something broken?
 
-Type `/reloadui`, then open an [issue](../../issues) and say what you did and what you saw. A screenshot helps most. The file `SavedVariables.lua` in the WarpUI folder under `user/settings` holds a list of errors. It also holds names of players the addon has seen, so look through it before you share it.
+Type `/reloadui`, then ask on [Discord](https://discord.gg/feu7Gdr3) or open an [issue](../../issues) and say what you did and what you saw. A screenshot helps most. The file `SavedVariables.lua` in the WarpUI folder under `user/settings` holds a list of errors. It also holds names of players the addon has seen, so look through it before you share it.
 
 ## Credits
 
