@@ -46,8 +46,20 @@ The pictures are drawn from the addon's own files outside the game.
 
 Type `/reloadui`, then open an [issue](../../issues) and say what you did and what you saw. A screenshot helps most. The file `SavedVariables.lua` in the WarpUI folder under `user/settings` holds a list of errors. It also holds names of players the addon has seen, so look through it before you share it.
 
-## Thanks
+## Credits
 
-WarpUI builds on ideas from many addon authors. See [CREDITS.md](CREDITS.md).
+WarpUI stands on the work of other addon authors:
+
+- **Talvinen** for Amethyst (cast bar timing)
+- **Healix** for BuffHead and LibGroup (buff lists, group and distances)
+- **Sullemunk** and **Caffeine** for Teather and Tether (the guard line)
+- **Computerpunk, Dunnar, Guttsu** and **Caffeine** for WarBoard (bottom bar menu)
+- **LM** for Enemy (stagger effects)
+- **Grayhoof** for WSCT (combat text)
+- **Raidez** for TidyRoll and TidyChat (loot rolls, early chat)
+- **Wikki** for Pure and **Philosound** for Effigy (the first health frames)
+- the makers of the **VinyUI** pack, where it all started
+
+What came from whom is in [CREDITS.md](CREDITS.md).
 
 WarpUI is a fan project. It is not connected to Games Workshop, Mythic Entertainment, Electronic Arts or the Return of Reckoning team.
