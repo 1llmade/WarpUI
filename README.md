@@ -2,7 +2,7 @@
 
 A clean interface for **Warhammer Online: Return of Reckoning**. It replaces the health frames, nameplates, group, cast bar, chat, map, bags and more, and needs no other addon.
 
-![Classic style](docs/classic.png)
+![WarpUI in a fight on the Blighted Isle](docs/screenshot.jpg)
 
 ## Install
 
@@ -27,11 +27,49 @@ A new character is ready to play right away. The screen is arranged for your cla
 
 Every part can be switched off.
 
-| Clean | Settings | Layouts |
-|---|---|---|
-| ![Clean style](docs/clean.png) | ![Settings](docs/settings.png) | ![Layouts](docs/layouts.png) |
+## Up close
 
-The pictures are drawn from the addon's own files outside the game.
+**Your group, warband or scenario.** Class icon, health lost, a warning for whoever is about to die
+
+![Group frames](docs/parts/group.png)
+
+**You and your target,** with what is on them
+
+![Player and target frames](docs/parts/frames.png)
+
+| Loot rolls | Map |
+|---|---|
+| ![Loot rolls with Need, Greed and Pass](docs/parts/loot.png) | ![Map with status icons](docs/parts/map.png) |
+| Left-click an item to need, right-click to greed, middle-click to pass | Mail, queue, war report and more at the side |
+
+| Chat | Rewards |
+|---|---|
+| ![Chat without a window](docs/parts/chat.png) | ![Renown and XP](docs/parts/rewards.png) |
+| No window, only the words | Short and out of the way |
+
+**Buffs and debuffs on you,** with the time left
+
+![Buffs](docs/parts/buffs.png)
+
+**Action bars, class resource, Assist and Guard**
+
+![Action bars](docs/parts/bars.png)
+
+| Morale | Bottom bar: left, middle and right |
+|---|---|
+| ![Morale](docs/parts/morale.png) | ![Bottom bar](docs/parts/bottom-bar.png) |
+
+## Two styles
+
+The pictures above are Clean. Classic looks like this:
+
+![Classic style](docs/classic.png)
+
+| Settings | Layouts and style |
+|---|---|
+| ![Settings](docs/settings.png) | ![Layouts](docs/layouts.png) |
+
+The pictures in this part are drawn from the addon's own files outside the game.
 
 ## Commands
 
